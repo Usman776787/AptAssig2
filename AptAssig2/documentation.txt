@@ -1,0 +1,71 @@
+Snake Game – Brief Documentation
+
+Course: C# Application Development
+Assignment Type: Individual Project
+Student: [M Usman,Ahmad Raza]
+Date: December 13, 2025
+
+1. Introduction
+
+The Snake Game project is a classic arcade-style game implemented in C# Windows Forms. The main objective was to demonstrate understanding of controls, event handling, timers, and basic game logic, while providing a responsive and user-friendly interface.
+
+2. Design Choices
+a) User Interface (UI)
+
+Panels: Three panels were used:
+
+pnlHeader – Displays the game title.
+
+pnlMain – Game area where the snake moves; implemented as a DoubleBufferedPanel to eliminate flicker and blur.
+
+pnlRight – Displays score, level, food type, progress bar, and control buttons.
+
+Labels & Progress Bar: Provide real-time feedback for score, high score, level, and food type.
+
+Buttons: Start/Restart, Pause/Resume, Settings, and Sound toggle allow intuitive control of the game.
+
+b) Game Logic
+
+Timer-based loop (tmrMain): Controls smooth and continuous snake movement.
+
+Snake representation: List of Point objects, representing each segment.
+
+Movement controls: Arrow keys are used with restriction to prevent instant reversal.
+
+Food generation: Randomly placed on empty cells; includes three types: Normal, Bonus, and Slow.
+
+Collision detection: Checks for wall and self-collision to trigger the Game Over state.
+
+c) Game States
+
+Start Screen: Overlay with instructions to guide new players.
+
+Playing: Active game state with continuous snake movement.
+
+Paused: Stops timer and freezes game until resumed.
+
+Game Over: Displays final score and resets the game.
+
+d) Optional Features
+
+Levels & Speed: Game difficulty increases as the player progresses.
+
+Sound effects: Feedback on eating food and Game Over.
+
+Settings: Placeholder menu for changing snake and background colors.
+
+3. Implementation Highlights
+
+Double-buffered panel ensures smooth rendering without flicker.
+
+Dynamic food system with multiple types adds gameplay variety.
+
+Game loop via System.Windows.Forms.Timer ensures precise timing for movement.
+
+Object-oriented approach separates UI from game logic for maintainability.
+
+Keyboard input handling uses ProcessCmdKey for real-time responsiveness.
+
+4. Conclusion
+
+The Snake Game project demonstrates core C# concepts, including event handling, graphics rendering, timers, and UI control management, while providing a fully functional and interactive game. Optional features such as different food types, levels, and sound effects enhance user engagement and provide a complete game experience suitable for the assignment objectives.
